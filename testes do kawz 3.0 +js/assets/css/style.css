@@ -1,0 +1,197 @@
+.cabecalho{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 20px 0;  
+}
+.logo{
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+.titulo{
+    font-size: 32px;
+    line-height: 1;
+    margin: 0;
+    white-space: nowrap;
+}
+.body{
+    margin: 0;
+    min-height: 100vh;
+     color: #232520;
+  background-image:
+  radial-gradient(circle at 12% 0%, rgba(138, 154, 134, 0.35) 0%, transparent 45%),
+  radial-gradient(circle at 88% 0%, rgba(196, 179, 154, 0.38) 0%, transparent 45%),
+  repeating-linear-gradient(
+      0deg,
+      rgba(35, 37, 32, 0.015) 0px,
+      rgba(35, 37, 32, 0.015) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  background-attachment: fixed;
+  background-image: 
+    linear-gradient(rgba(242, 240, 235, 0.35), rgba(242, 240, 235, 0.45)),
+    url("karesansui.jfif");
+  background-size: cover;
+  background-position: center bottom;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+.cabecalho-chefe{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+   background: rgba(247, 245, 240, 0.48);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(35, 37, 32, 0.12);
+  box-shadow: 0 4px 20px rgba(35, 37, 32, 0.04);
+}
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.menu a {
+  position: relative;
+  text-decoration: none;
+  color: #232520;
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+    .menu a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;       
+  height: 1px;
+  background-color: #6B7B65;
+  transition: width 0.3s ease;
+}
+.menu a:hover {
+  color: #5A6B54; 
+}
+.menu a:hover::after {
+  width: 100%;         
+}
+.container-do-cadastro{
+    min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 20px;
+  box-sizing: border-box;
+}
+.card-cadastro {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  border-radius: 16px;
+  box-sizing: border-box;
+    background: rgba(247, 245, 240, 0.68);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 14px 36px rgba(31, 36, 31, 0.14);
+}
+.subtitulo {
+  margin: 0 0 6px 0;
+  font-size: 24px;
+  font-weight: 500;
+  color: #232520;
+}
+.descricao {
+  margin: 0 0 24px 0;
+  font-size: 14px;
+  color: #5C6158;
+}
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.campo label {
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #232520;
+  cursor: pointer;
+}
+.campo input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(35, 37, 32, 0.16);
+  background: rgba(255, 255, 255, 0.65);
+  color: #232520;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+.campo input:focus {
+  border-color: #6B7B65;
+  background: rgba(255, 255, 255, 0.9);
+}
+.btn-cadastrar {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3D4A3A;
+  color: #F7F5F0;
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+.btn-cadastrar:hover {
+  background-color: #2E382B;
+}
+.fundo-tela {
+  position: fixed;
+  inset: 0;           
+  z-index: -1;       
+  overflow: hidden;
+  pointer-events: none;
+}
+.imagem-fundo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  display: block;
+}
+.veu-fundo {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(242, 240, 235, 0.35),
+    rgba(242, 240, 235, 0.45)
+  );
+}
+.footer{
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+   background: rgba(247, 245, 240, 0.48);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(35, 37, 32, 0.12);
+  box-shadow: 0 4px 20px rgba(35, 37, 32, 0.04);
+}
+.direitos{
+  color: #1f2937;
+}
