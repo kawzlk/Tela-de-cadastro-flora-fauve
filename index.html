@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora Fauve</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script defer></script>
+</head>
+<header class="cabecalho-chefe">
+    <div class="cabecalho">
+        <img src="assets/css/images/bonsai-removebg-preview.png" alt="" class="logo">
+        <h1 class="titulo">Flora Fauve</h1>
+    </div>
+        <nav class="menu">
+            <a href="#">ateliê</a>
+            <a href="#">home</a>
+            <a href="#">guia de especies</a>
+        </nav>
+</header>
+<body>
+    <div class="fundo-tela" aria-hidden="true">
+        <img src="assets/css/images/Gemini_Generated_Image_jhaygjhaygjhaygj.jfif" alt="" class="imagem-fundo">
+        <div class="veu-fundo"></div>
+    </div>
+    <main class="container-do-cadastro">
+        <section class="card-cadastro animate__animated animate__fadeInUp animate__slow">
+            <h2 class="subtitulo">Criar conta</h2>
+            <p>Preencha os dados para acessar o ateliê</p>
+            <form class="formulario" action="#" method="post">
+                <div class="campo">
+                    <label for="nome">Nome completo*</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+                </div>
+                <div class="campo">
+                    <label for="email">E-mail*</label>
+                    <input type="email" id="email" name="email" placeholder="Seu@gmail.com" required >
+                </div>
+                <div class="campo">
+                    <label for="senha">Senha*</label>
+                    <input type="password" id="senha" name="senha" placeholder="••••••••" required>
+                </div>
+                <div class="campo">
+                    <label for="confirmar-senha">Confirmar senha</label>
+                    <input type="password" id="confirmarsenha" name="confirmar-senha" placeholder="••••••••" required>
+                </div>
+                <button onclick="qualquercoisa()" type="submit" class="btn-cadastrar">Cadastrar</button>
+            </form>
+
+        </section>
+
+    </main>
+    <footer class="bg-white/10 backdrop-blur-md border-t border-white/20 bg-stone-100/50 w-full py-4 px-6 flex items-center justify-center text-xs text-xs text-stone-800">
+        <div class="">
+            <p class="direitos">© 2026 Flora Fauve. Todos os direitos reservados</p>
+            <p class=" text-color#1f2937 80% flex flex-col items-center text-center">Arte do Cultivo</p>
+        </div>
+    </footer>
+     <script src="assets/css/javascript/script.js"></script>
+</body>
+</html>
