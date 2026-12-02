@@ -1,5 +1,6 @@
 
  function qualquercoisa() {
+  event.preventDefault();
     let  nome = document.getElementById('nome').value.trim();
     let  email = document.getElementById('email').value.trim();
     let  senha = document.getElementById('senha').value.trim();
